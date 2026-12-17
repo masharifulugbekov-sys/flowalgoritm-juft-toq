@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="floalgoritm juft toq"/>
+        <attribute name="authors" value="talaba2"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-12 04:16:57 TK"/>
+        <attribute name="created" value="dGFsYWJhMjtERVNLVE9QLTJIMVVSTEw7MjAyNi0xMi0xMjswNDoxMDoxOCBUSzszMDEy"/>
+        <attribute name="edited" value="dGFsYWJhMjtERVNLVE9QLTJIMVVSTEw7MjAyNi0xMi0xMjswNDoxNjo1NyBUSzsxOzMxMjk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Sonning juftning yoki toqligi haqida menga ma'lumaot beradigan sxema chizish&#13;&#10;%-&gt; qoldi bo'lish yani yani qoldiqini chizib beradi"/>
+            <declare name="number" type="Integer" array="False" size=""/>
+            <output expression="&quot;Sonning kiriting&quot;" newline="True"/>
+            <input variable="number"/>
+            <if expression="number % 2== 0">
+                <then>
+                    <output expression="&quot;juft&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Toq&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

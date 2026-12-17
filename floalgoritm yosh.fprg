@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="floalgoritm yosh"/>
+        <attribute name="authors" value="talaba2"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-12 04:08:50 TK"/>
+        <attribute name="created" value="dGFsYWJhMjtERVNLVE9QLTJIMVVSTEw7MjAyNi0xMi0xMjswMzoyNzozOCBUSzszMDIx"/>
+        <attribute name="edited" value="dGFsYWJhMjtERVNLVE9QLTJIMVVSTEw7MjAyNi0xMi0xMjswNDowODo1MCBUSzsxOzMxMjM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="0 dan 7 gacha bo'lsa yoshi u boshqa yoshida&#13;&#10;7 dan 18 yoshida bo'lsin u maktab o'qutuvchisi deb habarf&#13;&#10;18 yoshdan katta bo'lsa balog'at yoshi deb chiqarsin"/>
+            <declare name="yosh" type="Integer" array="False" size=""/>
+            <output expression="&quot;yoshingizni kiriting&quot;" newline="True"/>
+            <input variable="yosh"/>
+            <if expression="yosh&gt;= 0 and yosh &lt; 7">
+                <then>
+                    <output expression="&quot;Siz boqcha yoshidasiz&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="yosh &gt;=7 and yosh &lt;18">
+                        <then>
+                            <output expression="&quot;Siz maktab yoshidasiz&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="yosh &gt;= 18">
+                                <then>
+                                    <output expression="&quot;siz balogat yoshida siz&quot;" newline="True"/>
+                                </then>
+                                <else/>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
